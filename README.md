@@ -4,22 +4,54 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 
 | Total | Easy | Medium | Hard |
 |---:|---:|---:|---:|
-| 1 | 1 | 0 | 0 |
+| 2 | 1 | 0 | 1 |
 
-## Array (1)
-
-| # | Problem | Difficulty | Languages |
-|---:|---|---|---|
-| 1 | [Two Sum](0001-two-sum/) | Easy | C++ |
-
-## Hash Table (1)
+## Array (2)
 
 | # | Problem | Difficulty | Languages |
 |---:|---|---|---|
 | 1 | [Two Sum](0001-two-sum/) | Easy | C++ |
+| 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
+
+## Backtracking (1)
+
+| # | Problem | Difficulty | Languages |
+|---:|---|---|---|
+| 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
+
+## Dynamic Programming (1)
+
+| # | Problem | Difficulty | Languages |
+|---:|---|---|---|
+| 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
+
+## Hash Table (2)
+
+| # | Problem | Difficulty | Languages |
+|---:|---|---|---|
+| 1 | [Two Sum](0001-two-sum/) | Easy | C++ |
+| 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
+
+## Memoization (1)
+
+| # | Problem | Difficulty | Languages |
+|---:|---|---|---|
+| 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
+
+## String (1)
+
+| # | Problem | Difficulty | Languages |
+|---:|---|---|---|
+| 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
+
+## Trie (1)
+
+| # | Problem | Difficulty | Languages |
+|---:|---|---|---|
+| 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
 
 ---
 
 Made with [Prepton by PrepAce](https://prepace.in). Please don't edit the hidden data block below: Prepton uses it to rebuild your stats.
 
-<!-- prepton:data:eyJ2IjoxLCJlbnRyaWVzIjp7InR3by1zdW0iOnsiaWQiOiIxIiwic2x1ZyI6InR3by1zdW0iLCJ0aXRsZSI6IlR3byBTdW0iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiXSwibGFuZ3MiOnsiY3BwIjp7ImZpbGUiOiJ0d28tc3VtLmNwcCIsInJ1bnRpbWUiOiIxIG1zIiwicnVudGltZVBjdCI6OTguODAxMywibWVtb3J5IjoiMTQuOCBNQiIsIm1lbW9yeVBjdCI6NDAuMjE3MjAwMDAwMDAwMDksImF0IjoxNzk3NzcwMzY4LCJzaWQiOiIyMjIxMTgzNTQ0In19fX19:end -->
+<!-- prepton:data:eyJ2IjoxLCJlbnRyaWVzIjp7InR3by1zdW0iOnsiaWQiOiIxIiwic2x1ZyI6InR3by1zdW0iLCJ0aXRsZSI6IlR3byBTdW0iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiXSwibGFuZ3MiOnsiY3BwIjp7ImZpbGUiOiJ0d28tc3VtLmNwcCIsInJ1bnRpbWUiOiIxIG1zIiwicnVudGltZVBjdCI6OTguODAxMywibWVtb3J5IjoiMTQuOCBNQiIsIm1lbW9yeVBjdCI6NDAuMjE3MjAwMDAwMDAwMDksImF0IjoxNzk3NzcwMzY4LCJzaWQiOiIyMjIxMTgzNTQ0In19fSwid29yZC1icmVhay1paSI6eyJpZCI6IjE0MCIsInNsdWciOiJ3b3JkLWJyZWFrLWlpIiwidGl0bGUiOiJXb3JkIEJyZWFrIElJIiwiZGlmZmljdWx0eSI6IkhhcmQiLCJ0b3BpY3MiOlsiQXJyYXkiLCJIYXNoIFRhYmxlIiwiU3RyaW5nIiwiRHluYW1pYyBQcm9ncmFtbWluZyIsIkJhY2t0cmFja2luZyIsIlRyaWUiLCJNZW1vaXphdGlvbiJdLCJsYW5ncyI6eyJjcHAiOnsiZmlsZSI6IndvcmQtYnJlYWstaWkuY3BwIiwicnVudGltZSI6IjAgbXMiLCJydW50aW1lUGN0IjoxMDAsIm1lbW9yeSI6IjEwLjggTUIiLCJtZW1vcnlQY3QiOjQyLjMwNzU5OTk5OTk5OTk5NCwiYXQiOjE3OTc3NzE1MzksInNpZCI6IjIyMjExOTM2MzgifX19fX0=:end -->
