@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 1 ms (beats 15.99%) | 10.5 MB (beats 61.76%) | 2026-12-24 | [house-robber.cpp](house-robber.cpp) |
+| C++ | 0 ms (beats 100%) | 10.7 MB (beats 9.07%) | 2026-12-24 | [house-robber.cpp](house-robber.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).

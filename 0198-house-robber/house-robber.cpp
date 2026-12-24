@@ -12,7 +12,15 @@ public:
     }
     int rob(vector<int>& nums) {
         int n = nums.size();
-        vector<int> dp(n+1, -1);
-        return solve(0, nums, dp);
+        vector<int> dp(n+1, 0);
+        // return solve(0, nums, dp);
+        for(int i=n-1;i>=0;i--){
+            int take = nums[i];
+            if(i<n-1)
+                take = nums[i]+dp[i+2];
+            int notTake = dp[i+1];
+            dp[i] = max(take, notTake);
+        }
+        return max(dp[0], dp[1]);
     }
 };
