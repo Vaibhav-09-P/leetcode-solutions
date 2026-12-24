@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 9 ms (beats 7.07%) | 14.2 MB (beats 5.19%) | 2026-12-20 | [n-queens-ii.cpp](n-queens-ii.cpp) |
+| C++ | 10 ms (beats 6.21%) | 14.2 MB (beats 5.12%) | 2026-12-24 | [n-queens-ii.cpp](n-queens-ii.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
