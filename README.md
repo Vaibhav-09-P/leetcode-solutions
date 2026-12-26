@@ -4,7 +4,13 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 
 | Total | Easy | Medium | Hard |
 |---:|---:|---:|---:|
-| 8 | 3 | 2 | 3 |
+| 9 | 3 | 3 | 3 |
+
+## 0-1 Knapsack (1)
+
+| # | Problem | Difficulty | Languages |
+|---:|---|---|---|
+| 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/) | Medium | C++ |
 
 ## Algorithm X (1)
 
@@ -12,13 +18,14 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 |---:|---|---|---|
 | 52 | [N-Queens II](0052-n-queens-ii/) | Hard | C++ |
 
-## Array (6)
+## Array (7)
 
 | # | Problem | Difficulty | Languages |
 |---:|---|---|---|
 | 1 | [Two Sum](0001-two-sum/) | Easy | C++ |
 | 746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/) | Easy | C++ |
 | 198 | [House Robber](0198-house-robber/) | Medium | C++ |
+| 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/) | Medium | C++ |
 | 518 | [Coin Change II](0518-coin-change-ii/) | Medium | C++ |
 | 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
 | 403 | [Frog Jump](0403-frog-jump/) | Hard | C++ |
@@ -36,13 +43,14 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 |---:|---|---|---|
 | 518 | [Coin Change II](0518-coin-change-ii/) | Medium | C++ |
 
-## Dynamic Programming (6)
+## Dynamic Programming (7)
 
 | # | Problem | Difficulty | Languages |
 |---:|---|---|---|
 | 70 | [Climbing Stairs](0070-climbing-stairs/) | Easy | C++ |
 | 746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/) | Easy | C++ |
 | 198 | [House Robber](0198-house-robber/) | Medium | C++ |
+| 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/) | Medium | C++ |
 | 518 | [Coin Change II](0518-coin-change-ii/) | Medium | C++ |
 | 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
 | 403 | [Frog Jump](0403-frog-jump/) | Hard | C++ |
@@ -54,10 +62,11 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 | 1 | [Two Sum](0001-two-sum/) | Easy | C++ |
 | 140 | [Word Break II](0140-word-break-ii/) | Hard | C++ |
 
-## Knapsack Problem (1)
+## Knapsack Problem (2)
 
 | # | Problem | Difficulty | Languages |
 |---:|---|---|---|
+| 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum/) | Medium | C++ |
 | 518 | [Coin Change II](0518-coin-change-ii/) | Medium | C++ |
 
 ## Math (1)
@@ -89,4 +98,4 @@ Pushed automatically with [Prepton by PrepAce](https://prepace.in/learn).
 
 Made with [Prepton by PrepAce](https://prepace.in). Please don't edit the hidden data block below: Prepton uses it to rebuild your stats.
 
-<!-- prepton:data:eyJ2IjoxLCJlbnRyaWVzIjp7InR3by1zdW0iOnsiaWQiOiIxIiwic2x1ZyI6InR3by1zdW0iLCJ0aXRsZSI6IlR3byBTdW0iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiXSwibGFuZ3MiOnsiY3BwIjp7ImZpbGUiOiJ0d28tc3VtLmNwcCIsInJ1bnRpbWUiOiIxIG1zIiwicnVudGltZVBjdCI6OTguODAxMywibWVtb3J5IjoiMTQuOCBNQiIsIm1lbW9yeVBjdCI6NDAuMjE3MjAwMDAwMDAwMDksImF0IjoxNzk3NzcwMzY4LCJzaWQiOiIyMjIxMTgzNTQ0In19fSwid29yZC1icmVhay1paSI6eyJpZCI6IjE0MCIsInNsdWciOiJ3b3JkLWJyZWFrLWlpIiwidGl0bGUiOiJXb3JkIEJyZWFrIElJIiwiZGlmZmljdWx0eSI6IkhhcmQiLCJ0b3BpY3MiOlsiQXJyYXkiLCJIYXNoIFRhYmxlIiwiU3RyaW5nIiwiRHluYW1pYyBQcm9ncmFtbWluZyIsIkJhY2t0cmFja2luZyIsIlRyaWUiLCJNZW1vaXphdGlvbiJdLCJsYW5ncyI6eyJjcHAiOnsiZmlsZSI6IndvcmQtYnJlYWstaWkuY3BwIiwicnVudGltZSI6IjAgbXMiLCJydW50aW1lUGN0IjoxMDAsIm1lbW9yeSI6IjEwLjggTUIiLCJtZW1vcnlQY3QiOjQyLjMwNzU5OTk5OTk5OTk5NCwiYXQiOjE3OTc3NzE1MzksInNpZCI6IjIyMjExOTM2MzgifX19LCJuLXF1ZWVucy1paSI6eyJpZCI6IjUyIiwic2x1ZyI6Im4tcXVlZW5zLWlpIiwidGl0bGUiOiJOLVF1ZWVucyBJSSIsImRpZmZpY3VsdHkiOiJIYXJkIiwidG9waWNzIjpbIkJhY2t0cmFja2luZyIsIkFsZ29yaXRobSBYIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoibi1xdWVlbnMtaWkuY3BwIiwicnVudGltZSI6IjEwIG1zIiwicnVudGltZVBjdCI6Ni4yMDg0LCJtZW1vcnkiOiIxNC4yIE1CIiwibWVtb3J5UGN0Ijo1LjExODQwMDAwMDAwMDAwMSwiYXQiOjE3OTgxMTE0MzQsInNpZCI6IjIyMjM5NDM4OTMifX19LCJjbGltYmluZy1zdGFpcnMiOnsiaWQiOiI3MCIsInNsdWciOiJjbGltYmluZy1zdGFpcnMiLCJ0aXRsZSI6IkNsaW1iaW5nIFN0YWlycyIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbIk1hdGgiLCJEeW5hbWljIFByb2dyYW1taW5nIiwiTWVtb2l6YXRpb24iXSwibGFuZ3MiOnsiY3BwIjp7ImZpbGUiOiJjbGltYmluZy1zdGFpcnMuY3BwIiwicnVudGltZSI6IjEgbXMiLCJydW50aW1lUGN0IjoyMC40OTMzMDAwMDAwMDAwMDUsIm1lbW9yeSI6IjguNyBNQiIsIm1lbW9yeVBjdCI6MTMuMjI5OTk5OTk5OTk5OTgsImF0IjoxNzk3ODY3OTgxLCJzaWQiOiIyMjIxOTY4NDYxIn19fSwibWluLWNvc3QtY2xpbWJpbmctc3RhaXJzIjp7ImlkIjoiNzQ2Iiwic2x1ZyI6Im1pbi1jb3N0LWNsaW1iaW5nLXN0YWlycyIsInRpdGxlIjoiTWluIENvc3QgQ2xpbWJpbmcgU3RhaXJzIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOlsiQXJyYXkiLCJEeW5hbWljIFByb2dyYW1taW5nIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoibWluLWNvc3QtY2xpbWJpbmctc3RhaXJzLmNwcCIsInJ1bnRpbWUiOiIxIG1zIiwicnVudGltZVBjdCI6MjYuMTUwNTk5OTk5OTk5OTk3LCJtZW1vcnkiOiIxNy43IE1CIiwibWVtb3J5UGN0IjoxNy41Nzc0LCJhdCI6MTc5Nzg2ODc0OCwic2lkIjoiMjIyMTk3ODEyNSJ9fX0sImNvaW4tY2hhbmdlLWlpIjp7ImlkIjoiNTE4Iiwic2x1ZyI6ImNvaW4tY2hhbmdlLWlpIiwidGl0bGUiOiJDb2luIENoYW5nZSBJSSIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOlsiQXJyYXkiLCJEeW5hbWljIFByb2dyYW1taW5nIiwiS25hcHNhY2sgUHJvYmxlbSIsIkNvbXBsZXRlIEtuYXBzYWNrIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoiY29pbi1jaGFuZ2UtaWkuY3BwIiwicnVudGltZSI6IjU3IG1zIiwicnVudGltZVBjdCI6MjUuMjgxNjAwMDAwMDAwMDIsIm1lbW9yeSI6IjM3LjQgTUIiLCJtZW1vcnlQY3QiOjIzLjM1NjYwMDAwMDAwMDAxLCJhdCI6MTc5ODExMjQ1NCwic2lkIjoiMjIyMzk1MTA0NSJ9fX0sImhvdXNlLXJvYmJlciI6eyJpZCI6IjE5OCIsInNsdWciOiJob3VzZS1yb2JiZXIiLCJ0aXRsZSI6IkhvdXNlIFJvYmJlciIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOlsiQXJyYXkiLCJEeW5hbWljIFByb2dyYW1taW5nIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoiaG91c2Utcm9iYmVyLmNwcCIsInJ1bnRpbWUiOiIwIG1zIiwicnVudGltZVBjdCI6MTAwLCJtZW1vcnkiOiIxMC43IE1CIiwibWVtb3J5UGN0Ijo5LjA2NjgwMDAwMDAwMDAwOCwiYXQiOjE3OTgxMTMxNDcsInNpZCI6IjIyMjM5NTYxMDcifX19LCJmcm9nLWp1bXAiOnsiaWQiOiI0MDMiLCJzbHVnIjoiZnJvZy1qdW1wIiwidGl0bGUiOiJGcm9nIEp1bXAiLCJkaWZmaWN1bHR5IjoiSGFyZCIsInRvcGljcyI6WyJBcnJheSIsIkR5bmFtaWMgUHJvZ3JhbW1pbmciXSwibGFuZ3MiOnsiY3BwIjp7ImZpbGUiOiJmcm9nLWp1bXAuY3BwIiwicnVudGltZSI6IjEwMyBtcyIsInJ1bnRpbWVQY3QiOjc2LjI3NDIwMDAwMDAwMDEsIm1lbW9yeSI6IjIwLjMgTUIiLCJtZW1vcnlQY3QiOjk5LjExNzYwMDAwMDAwMDAxLCJhdCI6MTc5ODI4MDI5MSwic2lkIjoiMjIyNTEwMTg2OCJ9fX19fQ==:end -->
+<!-- prepton:data:eyJ2IjoxLCJlbnRyaWVzIjp7InR3by1zdW0iOnsiaWQiOiIxIiwic2x1ZyI6InR3by1zdW0iLCJ0aXRsZSI6IlR3byBTdW0iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiXSwibGFuZ3MiOnsiY3BwIjp7ImZpbGUiOiJ0d28tc3VtLmNwcCIsInJ1bnRpbWUiOiIxIG1zIiwicnVudGltZVBjdCI6OTguODAxMywibWVtb3J5IjoiMTQuOCBNQiIsIm1lbW9yeVBjdCI6NDAuMjE3MjAwMDAwMDAwMDksImF0IjoxNzk3NzcwMzY4LCJzaWQiOiIyMjIxMTgzNTQ0In19fSwid29yZC1icmVhay1paSI6eyJpZCI6IjE0MCIsInNsdWciOiJ3b3JkLWJyZWFrLWlpIiwidGl0bGUiOiJXb3JkIEJyZWFrIElJIiwiZGlmZmljdWx0eSI6IkhhcmQiLCJ0b3BpY3MiOlsiQXJyYXkiLCJIYXNoIFRhYmxlIiwiU3RyaW5nIiwiRHluYW1pYyBQcm9ncmFtbWluZyIsIkJhY2t0cmFja2luZyIsIlRyaWUiLCJNZW1vaXphdGlvbiJdLCJsYW5ncyI6eyJjcHAiOnsiZmlsZSI6IndvcmQtYnJlYWstaWkuY3BwIiwicnVudGltZSI6IjAgbXMiLCJydW50aW1lUGN0IjoxMDAsIm1lbW9yeSI6IjEwLjggTUIiLCJtZW1vcnlQY3QiOjQyLjMwNzU5OTk5OTk5OTk5NCwiYXQiOjE3OTc3NzE1MzksInNpZCI6IjIyMjExOTM2MzgifX19LCJuLXF1ZWVucy1paSI6eyJpZCI6IjUyIiwic2x1ZyI6Im4tcXVlZW5zLWlpIiwidGl0bGUiOiJOLVF1ZWVucyBJSSIsImRpZmZpY3VsdHkiOiJIYXJkIiwidG9waWNzIjpbIkJhY2t0cmFja2luZyIsIkFsZ29yaXRobSBYIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoibi1xdWVlbnMtaWkuY3BwIiwicnVudGltZSI6IjEwIG1zIiwicnVudGltZVBjdCI6Ni4yMDg0LCJtZW1vcnkiOiIxNC4yIE1CIiwibWVtb3J5UGN0Ijo1LjExODQwMDAwMDAwMDAwMSwiYXQiOjE3OTgxMTE0MzQsInNpZCI6IjIyMjM5NDM4OTMifX19LCJjbGltYmluZy1zdGFpcnMiOnsiaWQiOiI3MCIsInNsdWciOiJjbGltYmluZy1zdGFpcnMiLCJ0aXRsZSI6IkNsaW1iaW5nIFN0YWlycyIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbIk1hdGgiLCJEeW5hbWljIFByb2dyYW1taW5nIiwiTWVtb2l6YXRpb24iXSwibGFuZ3MiOnsiY3BwIjp7ImZpbGUiOiJjbGltYmluZy1zdGFpcnMuY3BwIiwicnVudGltZSI6IjEgbXMiLCJydW50aW1lUGN0IjoyMC40OTMzMDAwMDAwMDAwMDUsIm1lbW9yeSI6IjguNyBNQiIsIm1lbW9yeVBjdCI6MTMuMjI5OTk5OTk5OTk5OTgsImF0IjoxNzk3ODY3OTgxLCJzaWQiOiIyMjIxOTY4NDYxIn19fSwibWluLWNvc3QtY2xpbWJpbmctc3RhaXJzIjp7ImlkIjoiNzQ2Iiwic2x1ZyI6Im1pbi1jb3N0LWNsaW1iaW5nLXN0YWlycyIsInRpdGxlIjoiTWluIENvc3QgQ2xpbWJpbmcgU3RhaXJzIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOlsiQXJyYXkiLCJEeW5hbWljIFByb2dyYW1taW5nIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoibWluLWNvc3QtY2xpbWJpbmctc3RhaXJzLmNwcCIsInJ1bnRpbWUiOiIxIG1zIiwicnVudGltZVBjdCI6MjYuMTUwNTk5OTk5OTk5OTk3LCJtZW1vcnkiOiIxNy43IE1CIiwibWVtb3J5UGN0IjoxNy41Nzc0LCJhdCI6MTc5Nzg2ODc0OCwic2lkIjoiMjIyMTk3ODEyNSJ9fX0sImNvaW4tY2hhbmdlLWlpIjp7ImlkIjoiNTE4Iiwic2x1ZyI6ImNvaW4tY2hhbmdlLWlpIiwidGl0bGUiOiJDb2luIENoYW5nZSBJSSIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOlsiQXJyYXkiLCJEeW5hbWljIFByb2dyYW1taW5nIiwiS25hcHNhY2sgUHJvYmxlbSIsIkNvbXBsZXRlIEtuYXBzYWNrIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoiY29pbi1jaGFuZ2UtaWkuY3BwIiwicnVudGltZSI6IjU3IG1zIiwicnVudGltZVBjdCI6MjUuMjgxNjAwMDAwMDAwMDIsIm1lbW9yeSI6IjM3LjQgTUIiLCJtZW1vcnlQY3QiOjIzLjM1NjYwMDAwMDAwMDAxLCJhdCI6MTc5ODExMjQ1NCwic2lkIjoiMjIyMzk1MTA0NSJ9fX0sImhvdXNlLXJvYmJlciI6eyJpZCI6IjE5OCIsInNsdWciOiJob3VzZS1yb2JiZXIiLCJ0aXRsZSI6IkhvdXNlIFJvYmJlciIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOlsiQXJyYXkiLCJEeW5hbWljIFByb2dyYW1taW5nIl0sImxhbmdzIjp7ImNwcCI6eyJmaWxlIjoiaG91c2Utcm9iYmVyLmNwcCIsInJ1bnRpbWUiOiIwIG1zIiwicnVudGltZVBjdCI6MTAwLCJtZW1vcnkiOiIxMC43IE1CIiwibWVtb3J5UGN0Ijo5LjA2NjgwMDAwMDAwMDAwOCwiYXQiOjE3OTgxMTMxNDcsInNpZCI6IjIyMjM5NTYxMDcifX19LCJmcm9nLWp1bXAiOnsiaWQiOiI0MDMiLCJzbHVnIjoiZnJvZy1qdW1wIiwidGl0bGUiOiJGcm9nIEp1bXAiLCJkaWZmaWN1bHR5IjoiSGFyZCIsInRvcGljcyI6WyJBcnJheSIsIkR5bmFtaWMgUHJvZ3JhbW1pbmciXSwibGFuZ3MiOnsiY3BwIjp7ImZpbGUiOiJmcm9nLWp1bXAuY3BwIiwicnVudGltZSI6IjEwMyBtcyIsInJ1bnRpbWVQY3QiOjc2LjI3NDIwMDAwMDAwMDEsIm1lbW9yeSI6IjIwLjMgTUIiLCJtZW1vcnlQY3QiOjk5LjExNzYwMDAwMDAwMDAxLCJhdCI6MTc5ODI4MDI5MSwic2lkIjoiMjIyNTEwMTg2OCJ9fX0sInBhcnRpdGlvbi1lcXVhbC1zdWJzZXQtc3VtIjp7ImlkIjoiNDE2Iiwic2x1ZyI6InBhcnRpdGlvbi1lcXVhbC1zdWJzZXQtc3VtIiwidGl0bGUiOiJQYXJ0aXRpb24gRXF1YWwgU3Vic2V0IFN1bSIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOlsiQXJyYXkiLCJEeW5hbWljIFByb2dyYW1taW5nIiwiS25hcHNhY2sgUHJvYmxlbSIsIjAtMSBLbmFwc2FjayJdLCJsYW5ncyI6eyJjcHAiOnsiZmlsZSI6InBhcnRpdGlvbi1lcXVhbC1zdWJzZXQtc3VtLmNwcCIsInJ1bnRpbWUiOiIyMTMgbXMiLCJydW50aW1lUGN0IjoxNi43NDg3MDAwMDAwMDAwNjcsIm1lbW9yeSI6IjExMSBNQiIsIm1lbW9yeVBjdCI6MjAuODE2MzAwMDAwMDAwMjY1LCJhdCI6MTc5ODMwODMxOCwic2lkIjoiMjIyNTM3OTA2NiJ9fX19fQ==:end -->
