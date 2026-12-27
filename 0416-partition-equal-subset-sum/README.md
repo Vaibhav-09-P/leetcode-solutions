@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 213 ms (beats 16.75%) | 111 MB (beats 20.82%) | 2026-12-26 | [partition-equal-subset-sum.cpp](partition-equal-subset-sum.cpp) |
+| C++ | 154 ms (beats 46.65%) | 111.2 MB (beats 15.74%) | 2026-12-27 | [partition-equal-subset-sum.cpp](partition-equal-subset-sum.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
