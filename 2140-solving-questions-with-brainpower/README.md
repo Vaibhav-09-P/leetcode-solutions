@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 14 ms (beats 39.91%) | 127.5 MB (beats 25.55%) | 2026-12-29 | [solving-questions-with-brainpower.cpp](solving-questions-with-brainpower.cpp) |
+| C++ | 4 ms (beats 88.6%) | 119.4 MB (beats 95.4%) | 2026-12-29 | [solving-questions-with-brainpower.cpp](solving-questions-with-brainpower.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).

@@ -11,7 +11,16 @@ public:
         return dp[idx] = max(take, notTake);
     }
     long long mostPoints(vector<vector<int>>& questions) {
-        vector<long long> dp(questions.size()+1, -1);
-        return solve(0, questions, dp);
+        vector<long long> dp(questions.size()+1, 0);
+        int n = questions.size();
+        // return solve(0, questions, dp);
+        // dp[0] = questions[0][0];
+        for(int i=n-1;i>=0;i--){
+            long long notTake = dp[i+1];
+            int next = i+questions[i][1]+1;
+            long long take = questions[i][0]+dp[min(next, n)];
+            dp[i] = max(take, notTake);
+        }
+        return dp[0];
     }
 };
