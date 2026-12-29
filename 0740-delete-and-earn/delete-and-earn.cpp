@@ -1,28 +1,18 @@
 class Solution {
 public:
-    int solve(int idx, vector<int>& nums, vector<int>& dp){
-        if(idx>=nums.size())
-            return 0;
-        if(dp[idx]!=-1)
-            return dp[idx];
-        int notTake = solve(idx+1, nums, dp);
-        int take = 0;
-        int pts = 0;
-        int i = idx;
-        while(i<nums.size() && nums[i]==nums[idx]){
-            pts += nums[i];
-            i++;
-        }
-        while(i<nums.size() && nums[i]<=nums[idx]+1){
-            i++;
-        }
-        take = pts+solve(i, nums, dp);
-        return dp[idx] = max(take, notTake);
-    }
     int deleteAndEarn(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
-        int n = nums.size();
-        vector<int> dp(n+1, -1);
-        return solve(0, nums, dp);
+        int maxi = *max_element(nums.begin(), nums.end());
+        vector<int> freq(maxi+1, 0);
+        for(auto num:nums){
+            freq[num]++;
+        }
+        vector<int> dp(maxi+1, 0);
+        dp[1] = freq[1];
+        for(int i=2;i<=maxi;i++){
+            int take = i*freq[i]+dp[i-2];
+            int notTake = dp[i-1];
+            dp[i] = max(take, notTake);
+        }
+        return dp[maxi];
     }
 };

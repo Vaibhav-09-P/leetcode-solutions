@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 5 ms (beats 31.82%) | 17.8 MB (beats 24.09%) | 2026-12-29 | [delete-and-earn.cpp](delete-and-earn.cpp) |
+| C++ | 0 ms (beats 100%) | 15.8 MB (beats 67.87%) | 2026-12-29 | [delete-and-earn.cpp](delete-and-earn.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
