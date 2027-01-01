@@ -21,7 +21,25 @@ public:
     }
     int findMaxForm(vector<string>& strs, int m, int n) {
         int num = strs.size();
-        dp = vector<vector<vector<int>>>(num+1, vector<vector<int>>(m+1, vector<int>(n+1, -1)));
-        return solve(0, strs, m, n);
+        dp = vector<vector<vector<int>>>(num+1, vector<vector<int>>(m+1, vector<int>(n+1, 0)));
+        // return solve(0, strs, m, n);
+        for(int i=1;i<num+1;i++){
+            int zeros = 0, ones = 0;
+            for(char c:strs[i-1]){
+                if(c=='1')
+                    ones++;
+                else
+                    zeros++;
+            }
+            for(int z=0;z<m+1;z++){
+                for(int o=0;o<n+1;o++){
+                    if(z>=zeros && o>=ones)
+                        dp[i][z][o] = max(1+dp[i-1][z-zeros][o-ones], dp[i-1][z][o]);
+                    else
+                        dp[i][z][o] = dp[i-1][z][o];
+                }
+            }
+        }
+        return dp[num][m][n];
     }
 };

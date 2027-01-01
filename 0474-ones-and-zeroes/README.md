@@ -9,6 +9,6 @@
 
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
-| C++ | 229 ms (beats 19.17%) | 106.7 MB (beats 15.71%) | 2027-01-01 | [ones-and-zeroes.cpp](ones-and-zeroes.cpp) |
+| C++ | 241 ms (beats 16.02%) | 106.4 MB (beats 20.21%) | 2027-01-01 | [ones-and-zeroes.cpp](ones-and-zeroes.cpp) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
